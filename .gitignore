@@ -1,0 +1,34 @@
+
+# Environment dan rahasia
+.env
+.env.*
+!.env.example
+secrets/
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Airflow
+airflow/logs/
+logs/
+
+# Data dan database lokal
+data/raw/
+data/processed/
+*.parquet
+*.dump
+*.backup
+*.sqlite
+*.db
+
+# Sistem operasi
+.DS_Store
+
+# Konfigurasi Airflow lokal yang berisi rahasia
+airflow/config/airflow.cfg
